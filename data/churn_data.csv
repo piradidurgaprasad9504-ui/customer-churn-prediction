@@ -1,0 +1,21 @@
+customer_id,gender,age,tenure,monthly_charges,total_charges,contract,churn
+1,Male,25,2,70,140,Month-to-month,Yes
+2,Female,35,24,55,1320,One year,No
+3,Male,45,12,80,960,Month-to-month,Yes
+4,Female,29,36,60,2160,Two year,No
+5,Male,52,6,90,540,Month-to-month,Yes
+6,Female,41,48,65,3120,Two year,No
+7,Male,33,18,75,1350,One year,No
+8,Female,23,3,85,255,Month-to-month,Yes
+9,Male,60,60,50,3000,Two year,No
+10,Female,38,8,95,760,Month-to-month,Yes
+11,Male,27,30,70,2100,One year,No
+12,Female,49,5,88,440,Month-to-month,Yes
+13,Male,44,42,62,2604,Two year,No
+14,Female,31,15,78,1170,One year,No
+15,Male,56,4,99,396,Month-to-month,Yes
+16,Female,26,54,45,2430,Two year,No
+17,Male,39,9,82,738,Month-to-month,Yes
+18,Female,47,28,58,1624,One year,No
+19,Male,22,2,92,184,Month-to-month,Yes
+20,Female,53,60,48,2880,Two year,No
