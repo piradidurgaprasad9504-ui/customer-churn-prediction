@@ -14,7 +14,12 @@ This project uses Machine Learning to predict whether a customer is likely to le
 ## Project Structure
 ```text
 customer-churn-prediction/
-│
+│## Screenshots
+
+### Streamlit Web Application
+![App Interface](screenshots/app-interface.png)
+
+### Customer Churn Prediction Result
 ├── data/
 │   └── churn_data.csv
 │
@@ -61,3 +66,10 @@ This project currently uses a small sample dataset for learning and demonstratio
 
 ## Author
 AI Engineer Portfolio Project
+## Screenshots
+
+### Streamlit Web Application
+![App Interface](screenshots/app-interface.png)
+
+### Customer Churn Prediction Result
+![Prediction Result](screenshots/prediction-result.png)
