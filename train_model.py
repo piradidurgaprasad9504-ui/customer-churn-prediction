@@ -11,7 +11,7 @@ from sklearn.linear_model import LogisticRegression
 from sklearn.metrics import accuracy_score, classification_report
 
 # 1. Load real dataset
-data = pd.read_csv("data/telco-customer-churn.csv")
+data = pd.read_csv("data/Telco-Customer-Churn.Csv")
 
 # 2. Clean TotalCharges
 data["TotalCharges"] = pd.to_numeric(
