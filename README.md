@@ -1,7 +1,16 @@
 # Customer Churn Prediction
 
 ## Project Overview
-This project uses Machine Learning to predict whether a customer is likely to leave a service (churn) based on customer information.
+A Machine Learning project that predicts whether a telecom customer is likely to leave a service using customer demographics, subscription details, and billing information.
+
+The project uses the Telco Customer Churn dataset containing 7,043 customer records and 21 columns.
+
+## Dataset
+- Total Records: 7,043
+- Total Columns: 21
+- Target Variable: Churn
+- No Churn: 5,174
+- Churn: 1,869
 
 ## Technologies Used
 - Python
@@ -21,9 +30,11 @@ customer-churn-prediction/
 
 ### Customer Churn Prediction Result
 ├── data/
-│   └── churn_data.csv
+│   ├── churn_data.csv
+│   └── telco-customer-churn.csv
 │
 ├── train_model.py
+├── train_model_old.py
 ├── predict.py
 ├── churn_model.pkl
 ├── app.py
@@ -31,38 +42,54 @@ customer-churn-prediction/
 ```
 
 ## Features
-- Customer data processing
+- Real-world telecom customer dataset
+- Data preprocessing and missing-value handling
+- Categorical feature encoding
+- Feature scaling
 - Machine Learning model training
 - Customer churn prediction
+- Churn probability estimation
 - Interactive Streamlit web application
 
 ## Machine Learning Algorithm
 Logistic Regression
 
+## Model Evaluation
+- Accuracy: 80.55%
+- Test Records: 1,409
+
+### Classification Report
+
+| Metric | No Churn | Churn |
+|---|---:|---:|
+| Precision | 0.85 | 0.66 |
+| Recall | 0.89 | 0.56 |
+| F1-score | 0.87 | 0.60 |
+
 ## How to Run
 
-1. Install the required libraries:
+### 1. Install dependencies
 ```bash
 pip install pandas numpy scikit-learn joblib streamlit
 ```
 
-2. Train the model:
+### 2. Train the model
 ```bash
 python train_model.py
 ```
 
-3. Run the prediction script:
+### 3. Run prediction script
 ```bash
 python predict.py
 ```
 
-4. Launch the web application:
+### 4. Launch Streamlit application
 ```bash
 streamlit run app.py
 ```
 
 ## Important Note
-This project currently uses a small sample dataset for learning and demonstration. Its evaluation results should not be treated as evidence of real-world predictive performance.
+The model evaluation results are based on a held-out test split of the dataset. Performance may vary on new customer data.
 
 ## Author
 AI Engineer Portfolio Project
