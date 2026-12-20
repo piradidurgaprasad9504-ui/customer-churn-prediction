@@ -1,6 +1,11 @@
 
 # Customer Churn Prediction
 
+## Live Demo
+[Launch Live App](https://customer-churn-prediction-6kkwk9h9ueqnqxjbjyntmh.streamlit.app/)
+
+## Project Overview
+
 ## Project Overview
 A Machine Learning project that predicts whether a telecom customer is likely to leave a service using customer demographics, subscription details, and billing information.
 
