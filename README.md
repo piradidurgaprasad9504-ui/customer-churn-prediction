@@ -3,6 +3,20 @@
 
 ## Live Demo
 [Launch Live App](https://customer-churn-prediction-6kkwk9h9ueqnqxjbjyntmh.streamlit.app/)
+## Screenshots
+
+### 1. Streamlit Web Application
+
+![App Interface](screenshots/app-interface.png)
+
+### 2. Customer Details
+
+![Customer Details](screenshots/customer-details.png)
+
+### 3. Prediction Result
+
+![Prediction Result](screenshots/prediction-result.png)
+
 
 ## Project Overview
 
@@ -96,20 +110,6 @@ Launch the web application:
 ```bash
 streamlit run app.py
 ```
-
-## Screenshots
-
-### 1. Streamlit Web Application
-
-![App Interface](screenshots/app-interface.png)
-
-### 2. Customer Details
-
-![Customer Details](screenshots/customer-details.png)
-
-### 3. Prediction Result
-
-![Prediction Result](screenshots/prediction-result.png)
 
 ## Future Improvements
 - Improve churn recall using class weights.
